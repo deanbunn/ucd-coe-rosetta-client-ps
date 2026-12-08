@@ -345,11 +345,18 @@ class RosettaPerson
 
 class RosettaAPIWorker
 {
-
+    [ValidateNotNullOrEmpty()]
     [string]$BaseURL
+
+    [ValidateNotNullOrEmpty()]
     [string]$TokenURL
+
+    [ValidateNotNullOrEmpty()]
     [string]$ClientID
+
+    [ValidateNotNullOrEmpty()]
     [string]$ClientSecret
+    
     [string]$OAuthToken
     [int]$ErrorCount
     [datetime]$ExpiresIn
